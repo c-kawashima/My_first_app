@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Mathe Spaß">
+    <link rel="apple-touch-icon" href="icon.png">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <title>Mathe Spaß!</title>
+</head>
+<body>
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen active">
+        <h1>🧮 Mathe Spaß!</h1>
+        <p class="subtitle">Übe Plus und Minus</p>
+        <div class="mode-buttons">
+            <button class="mode-btn" onclick="startGame('plus')">➕ Plus</button>
+            <button class="mode-btn" onclick="startGame('minus')">➖ Minus</button>
+            <button class="mode-btn mixed" onclick="startGame('mixed')">➕➖ Gemischt</button>
+        </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="screen">
+        <div class="top-bar">
+            <button class="back-btn" onclick="goHome()">🏠</button>
+            <div class="score">⭐ <span id="score">0</span></div>
+            <div class="streak" id="streak"></div>
+        </div>
+
+        <div class="problem-area">
+            <div id="apples" class="apples"></div>
+            <div class="problem">
+                <span id="num1" class="num">3</span>
+                <span id="operator" class="operator">+</span>
+                <span id="num2" class="num">5</span>
+                <span class="equals">=</span>
+                <span class="question">?</span>
+            </div>
+        </div>
+
+        <div id="feedback" class="feedback"></div>
+
+        <div id="choices" class="choices"></div>
+    </div>
+
+    <!-- Confetti canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="app.js"></script>
+</body>
+</html>
